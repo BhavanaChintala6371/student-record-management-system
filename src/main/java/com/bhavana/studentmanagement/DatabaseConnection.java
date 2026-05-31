@@ -8,7 +8,7 @@ public class DatabaseConnection {
 
     private static final String URL = "jdbc:mysql://localhost:3306/student_db";
     private static final String USERNAME = "root";
-    private static final String PASSWORD = "your_password";
+    private static final String PASSWORD = System.getenv("MYSQL_PASSWORD");
 
     public static Connection getConnection() {
         Connection connection = null;
